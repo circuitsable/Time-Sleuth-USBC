@@ -1,6 +1,6 @@
 # Time Sleuth
 
-A cheap and easy to build HDMI lag tester now with USB C! Through hole components were chosen to aid in assembly.  Resistors and Caps are still surface mount but a larger 0805 package size. 
+A cheap to build HDMI lag tester now with USB C! Resistors and Caps are surface mount 0805 package size (except the USB C 0603 CC resistors). USB C Port may be tricky to hand solder.
 
 An altera USB-Blaster is required to program the board. Firmware was created by Chriz2600 and can be found on his Github https://github.com/chriz2600/time-sleuth
 
