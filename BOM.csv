@@ -11,9 +11,9 @@ R16 R8 R9 ,3,2.2K,Resistors_SMD:R_0805_HandSoldering,,
 R2 ,1,R_PHOTO,LEDs:LED-5MM,,475-1437-ND 
 R20 R5 ,2,1K,Resistors_SMD:R_0805_HandSoldering,,
 R10 R11 R12 R13 R14 R15 R17 R18 R19 R21 R22 R3 R4 ,13,10K,Resistors_SMD:R_0805_HandSoldering,,
-R23 R24 ,2,5.1K,Resistors_SMD:R_0805_HandSoldering,,
 R6 ,1,510,Resistors_SMD:R_0805_HandSoldering,,
 R7 ,1,5K,Resistors_SMD:R_0805_HandSoldering,,
+R23 R24 ,2,5.1K,Resistors_SMD:R_0805_HandSoldering,,
 SW1 ,1,SS-10-23NP-LE,pads:SS-10-23NP-LE,,563-1084-ND
 SW1_OPT ,1,SS-10-15SP-LE,pads:SS-10-23NP-LE,,563-1078-ND
 U1 ,1,10M02SCE144C8G,Altera:altera144_wcenterpad,,544-3098-ND 
