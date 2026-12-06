@@ -10,4 +10,4 @@ https://oshpark.com/shared_projects/XytKcDBR
 A 3D printed case is also available but not required for the unit to function.  The STL file can be downloaded in this repository or from https://www.printables.com/model/1232708-time-sleuth-case.
 The case is joined with 4 M2*16mm screws and 4 M2 nuts
 
-##### The schematic file is broken due to missing custom ICs, so I didnt bother changing the USB as well. The BOM was updated though
+##### The schematic file is broken due to missing custom symbols, so I didnt bother changing the USB as well. The BOM was updated though
