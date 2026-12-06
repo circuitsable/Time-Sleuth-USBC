@@ -1,4 +1,4 @@
-# Time Sleuth
+# Time Sleuth USB C
 
 A cheap to build HDMI lag tester now with USB C! Resistors and Caps are surface mount 0805 package size (except the USB C 0603 CC resistors). USB C Port may be tricky to hand solder.
 
