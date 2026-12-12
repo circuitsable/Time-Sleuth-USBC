@@ -12,4 +12,4 @@ The case is joined with 4 M2*16mm screws and 4 M2 nuts
 
 ### At the moment, the 3D printed case is meant for the original version. It requires some trimming to accept the USB C Port for now.
 
-##### The schematic file is broken due to missing custom symbols, so I didnt bother changing the USB as well. The BOM was updated though
+##### The schematic file is broken due to missing custom symbols, so I didnt bother updating it. The BOM was updated though
