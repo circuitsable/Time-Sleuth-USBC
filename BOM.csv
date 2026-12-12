@@ -1,14 +1,14 @@
 Reference, Quantity, Value, Footprint,Notes,DigiKey,LCSC #
 C2 C3 C23,3,10u,Capacitors_SMD:C_0805_HandSoldering,16V,,
-C10 C11 C12 C13 C14 C15 C16 C17 C18 C20 C22 C4 C5 C6 C7 C8 C9 ,17,.1u,Capacitors_SMD:C_0805_HandSoldering,50V,,
+C10 C11 C12 C13 C14 C15 C16 C17 C18 C20 C22 C4 C5 C6 C7 C8 C9,17,.1u,Capacitors_SMD:C_0805_HandSoldering,50V,,
 D1 ,1,LED,LEDs:LED-5MM,,,
 J1 ,1,2000-1-1-20-00-BK,pads:HDMI_THRU,,1175-1700-ND ,C6369908
 J2 ,1,USB4105-GF-A,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,,USB4105-GF-A ,C2858270
 J3 ,1,AVR-JTAG-10,Connect:IDC_Header_Straight_10pins,,ED1543-ND ,C358743
-L1 ,1,MH2029-100Y,Capacitors_SMD:C_0805_HandSoldering,10 Ohm,MH2029-100YCT-ND,C51886087
+L1 ,1,MH2029-100Y,Capacitors_SMD:C_0805_HandSoldering,10 Ohm Ferrite Bead,MH2029-100YCT-ND,C51886087
 R1 ,1,300K,Resistors_SMD:R_0805_HandSoldering,NOT 150Ohm!,,
 R16 R8 R9 ,3,2.2K,Resistors_SMD:R_0805_HandSoldering,,,
-R2 ,1,R_PHOTO,LEDs:LED-5MM,,475-1437-ND ,C2900241
+R2 ,1,R_PHOTO,LEDs:LED-5MM,SFH 300‑3/4,475-1437-ND,C2900241
 R20 R5 ,2,1K,Resistors_SMD:R_0805_HandSoldering,,,
 R10 R11 R12 R13 R14 R15 R17 R18 R19 R21 R22 R3 R4 ,13,10K,Resistors_SMD:R_0805_HandSoldering,,,
 R6 ,1,510,Resistors_SMD:R_0805_HandSoldering,,,
