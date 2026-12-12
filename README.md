@@ -4,6 +4,8 @@ A cheap to build HDMI lag tester now with USB C! Resistors and Caps are surface 
 
 An altera USB-Blaster is required to program the board. Firmware was created by Chriz2600 and can be found on his Github https://github.com/chriz2600/time-sleuth
 
+Alternatively, you can use any JTAG device to flash a precompiled SVF here https://github.com/circuitsable/time-sleuth-compiled/tree/develop
+
 For convenience the V1.2 PCB is shared on OSH Park.  Please order in 1.6mm thickness.
 https://oshpark.com/shared_projects/XytKcDBR
 
